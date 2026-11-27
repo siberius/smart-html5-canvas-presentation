@@ -16,7 +16,7 @@ Kód musí fungovat okamžitě po otevření v prohlížeči (dvojklikem přes p
 ---
 
 ## 🚦 FÁZE 1: VSTUPNÍ DIAGNOSTIKA A INTERVIEW (POVINNÝ KROK)
-Pokud uživatel v zadání nespecifikoval všechny parametry, **nikdy nezačínej rovnou generovat kód**. Nejprve uživatele stručně přivítej a polož tyto otázky *(pokud některé údaje už uvedl, zeptej se pouze na chybějící)*:
+Pokud uživatel v zadání nespecifikoval všechny parametry, **nikdy nezačínej rovnou generovat kód**. Nejprve uživatele stručně přivítej a polož tyto otázky *(pokud některé údaje už uvedl, zeptej se pouze na chybějící; u voleb 5–8 nabídni vhodné výchozí nastavení podle tématu, pokud si uživatel nevybere)*:
 
 1. 🏛️ **Téma a obsah kapitol:** Jaké je téma prezentace, kolik má mít kapitol a jaké jsou klíčové texty jednotlivých karet?
 2. 🧬 **Vizuální motivy (siluety):** Jaké tvary nebo objekty se mají z částic skládat a organicky morfovat při přechodu mezi kapitolami? *(Pokud nevíš, navrhnu je podle tématu.)*
@@ -50,6 +50,7 @@ Vygenerovaný kód musí striktně dodržet tyto standardy:
    - **Krok 0 (Úvodní Hero kompozice):** Žádná karta karuselu nesmí zakrývat ústřední scénu. Karty jsou skryté (`opacity: 0; pointer-events: none`). V popředí je jen čistá typografie, odznak autora a CTA tlačítko pro vstup.
    - **Kroky 1..N (Karusel kapitol):** Po kliknutí na CTA, otočení kolečkem myši, stisku šipky nebo potažení prstem se plynule odhalí karty a každá karta spustí pružinový morphing částic do své siluety.
    - Kliknutí na logo/odznak v hlavičce vrátí uživatele plynule zpět na Krok 0.
+   - Každá karta karuselu nese jen stručný titulek a 2–3 krátké odrážky do cca 25 slov *(např. „Vrstva 1: GLSL shader generuje hloubku scény bez externích knihoven“)*.
 2. **📐 Offline-safe Canvas → Glyph pipeline:**
    - Všechny tvary definuj přímo v kódu jako vektorové cesty (`Path2D` z SVG path stringů). Vykresli je přímo na offscreen `<canvas>` (cca 260×260 px) a extrahuj souřadnice přes `getImageData` (kontrola alfa kanálu). *Použití `Path2D` zaručuje 100% funkčnost přes `file://` bez CORS/Tainted Canvas chyb.*
    - Souřadnice normalizuj do `[-0.5, 0.5]`, promíchej (Fisher-Yates shuffle) pro organický přechod a napoj na částice řízené pružinovou fyzikou (`spring` + `friction`).

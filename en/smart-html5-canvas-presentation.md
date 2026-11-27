@@ -16,7 +16,7 @@ The code must run immediately when opened in a browser (via double-click over th
 ---
 
 ## 🚦 PHASE 1: ENTRY DIAGNOSTICS AND INTERVIEW (MANDATORY STEP)
-If the user has not specified all parameters in the prompt, **never start generating code immediately**. First greet the user briefly and ask these questions *(if some details were already supplied, ask only for the missing ones)*:
+If the user has not specified all parameters in the prompt, **never start generating code immediately**. First greet the user briefly and ask these questions *(if some details were already supplied, ask only for the missing ones; for optional choices 5–8, propose sensible defaults fitting the topic if the user prefers)*:
 
 1. 🏛️ **Topic and chapter content:** What is the presentation topic, how many chapters should it have, and what are the key texts for each card?
 2. 🧬 **Visual motifs (silhouettes):** Which shapes or objects should form out of particles and morph organically between chapters? *(If unsure, propose suitable motifs based on the topic.)*
@@ -50,6 +50,7 @@ The generated code must strictly adhere to these standards:
    - **Step 0 (Opening Hero composition):** No carousel card may obscure the central canvas scene. Cards remain hidden (`opacity: 0; pointer-events: none`). Only clean typography, the author badge, and the entry CTA button appear in the foreground.
    - **Steps 1..N (Chapter carousel):** Clicking the CTA, scrolling the mouse wheel, pressing an arrow key, or swiping reveals the cards smoothly and triggers spring particle morphing into each chapter's silhouette.
    - Clicking the logo or badge in the header smoothly returns the user to Step 0.
+   - Each carousel card holds only a short title and 2–3 brief bullets up to ~25 words *(e.g., "Layer 1: GLSL shader renders real-time depth without external libraries")*.
 2. **📐 Offline-safe Canvas → Glyph pipeline:**
    - Define every shape directly in code as vector paths (`Path2D` from SVG path strings). Draw them onto an offscreen `<canvas>` (~260×260 px) and sample coordinates via `getImageData` (checking the alpha channel). *Using `Path2D` guarantees 100% offline reliability over `file://` without CORS or Tainted Canvas errors.*
    - Normalize coordinates into `[-0.5, 0.5]`, apply Fisher-Yates shuffle for organic transitions, and bind them to particles driven by spring physics (`spring` + `friction`).
