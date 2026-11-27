@@ -1,5 +1,9 @@
 # Smart Prompt: Interactive HTML5 Canvas Presentation
 
+> Article and context on Vibemaker: [Interactive HTML5 Canvas Presentation](https://vibemaker.cz/clanek/html5-canvas-webgl-prezentace/)
+
+[![Interactive HTML5 Canvas Presentation](docs/nahled.gif)](https://vibemaker.cz/clanek/html5-canvas-webgl-prezentace/)
+
 [Česky](README.cs.md)
 
 A creative-coding prompt that guides an AI assistant to generate a complete, zero-dependency, offline HTML presentation featuring a WebGL shader background, spring-physics glyph particles and a two-phase interactive carousel.

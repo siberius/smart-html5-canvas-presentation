@@ -1,5 +1,9 @@
 # Smart Prompt: Interaktivní HTML5 Canvas prezentace (Glyph Engine & WebGL)
 
+> Online článek a kontext na Vibemaker: [Interaktivní HTML5 Canvas prezentace](https://vibemaker.cz/clanek/html5-canvas-webgl-prezentace/)
+
+[![Interaktivní HTML5 Canvas prezentace](docs/nahled.gif)](https://vibemaker.cz/clanek/html5-canvas-webgl-prezentace/)
+
 [English](README.md)
 
 Kreativně-programátorský prompt, který vede AI asistenta k vygenerování kompletní offline HTML prezentace v jediném souboru s WebGL shaderem na pozadí, částicovým enginem a dvoufázovým karuselem.
