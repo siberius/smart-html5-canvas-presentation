@@ -2,7 +2,11 @@
 
 > Article and context on Vibemaker: [Interactive HTML5 Canvas Presentation](https://vibemaker.cz/clanek/html5-canvas-webgl-prezentace/)
 
-[![Interactive HTML5 Canvas Presentation](docs/nahled.gif)](https://vibemaker.cz/clanek/html5-canvas-webgl-prezentace/)
+<p align="center">
+  <a href="https://vibemaker.cz/clanek/html5-canvas-webgl-prezentace/">
+    <img src="docs/nahled.gif" alt="Interactive HTML5 Canvas Presentation">
+  </a>
+</p>
 
 [Česky](README.cs.md)
 
